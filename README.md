@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:07110D,50:0B3D2E,100:16A36A&text=JARAJAPU%20GOWTHAM&fontColor=E9FFF4&fontSize=46&fontAlignY=42&desc=Web%20Developer%20%7C%20BCA%20Honours%20Student&descAlignY=62&descSize=17" width="100%" alt="Jarajapu Gowtham profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050907,25:09251D,55:0B513B,78:0E7651,100:06110D&height=260&section=header&text=JARAJAPU%20GOWTHAM&fontSize=52&fontColor=F2FFF8&fontAlign=50&fontAlignY=39&desc=WEB%20DEVELOPER%20%7C%20BCA%20HONOURS%20STUDENT&descSize=17&descAlign=50&descAlignY=58&animation=fadeIn" width="100%" alt="Jarajapu Gowtham — Obsidian Emerald banner"/>
 
 ### Building practical web experiences with JavaScript, React and modern web technologies.
 
