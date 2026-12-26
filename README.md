@@ -111,14 +111,12 @@ A project in my portfolio focused on a digital wallet concept. The repository wa
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=jarajapugowtham&show_icons=true&hide_border=true&bg_color=07110D&title_color=45D69A&icon_color=45D69A&text_color=E9FFF4&rank_icon=github" alt="GitHub profile statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jarajapugowtham&layout=compact&hide_border=true&bg_color=07110D&title_color=45D69A&text_color=E9FFF4" alt="Most used programming languages"/>
-
-<img src="https://streak-stats.demolab.com?user=jarajapugowtham&hide_border=true&background=07110D&ring=45D69A&fire=45D69A&currStreakLabel=E9FFF4&sideLabels=E9FFF4&currStreakNum=E9FFF4&sideNums=E9FFF4&dates=9AA9A1" alt="GitHub contribution streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jarajapugowtham&bg_color=07110D&color=E9FFF4&line=45D69A&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
+<img src="https://raw.githubusercontent.com/jarajapugowtham/jarajapugowtham/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution activity graph"/>
 
 </div>
+
+> The contribution animation is generated automatically by GitHub Actions and refreshes daily. The first image will appear after the workflow completes successfully.
+
 
 ---
 
