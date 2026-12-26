@@ -93,6 +93,16 @@ A weather application for exploring current conditions and forecast information 
 </tr>
 </table>
 
+### 💳 DigiWallet
+
+**Digital Wallet Project**
+
+A project in my portfolio focused on a digital wallet concept. The repository was not accessible during this update, so I have kept the description high-level rather than listing unverified features.
+
+[Repository](https://github.com/jarajapugowtham/DigiWallet)
+
+---
+
 **More experiments and code:** [Explore all repositories](https://github.com/jarajapugowtham?tab=repositories)
 
 ---
