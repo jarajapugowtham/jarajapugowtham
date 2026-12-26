@@ -1,118 +1,157 @@
 <div align="center">
-  
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=MERN+Stack+Developer;React+Node+Express+MongoDB" alt="Typing SVG" />
-  
-  <h1>👋 Hey, I'm JARAJAPU GOWTHAM</h1>
-  <h3>BCA Student @ Aditya Degree College, Andhra University</h3>
-  <p>Visakhapatnam, Andhra Pradesh</p>
-  
-  <p>
-    <a href="https://github.com/jarajapugowtham">
-      <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-    </a>
-    <a href="mailto:Jarajapugowtham0851@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-    </a>
-  </p>
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:07110D,50:0B3D2E,100:16A36A&text=JARAJAPU%20GOWTHAM&fontColor=E9FFF4&fontSize=46&fontAlignY=42&desc=Web%20Developer%20%7C%20BCA%20Honours%20Student&descAlignY=62&descSize=17" width="100%" alt="Jarajapu Gowtham profile banner"/>
+
+### Building practical web experiences with JavaScript, React and modern web technologies.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0B3D2E?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-jhsy.onrender.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jarajapugowtham)
+[![Email](https://img.shields.io/badge/Email-0B3D2E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Jarajapugowtham0851@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jarajapu-gowtham-b304112ab/)
+
+📍 Visakhapatnam, Andhra Pradesh, India
 
 </div>
 
 ---
 
-### 🚀 About Me
-BCA Student passionate about **MERN Stack Development**.  
-Building full-stack apps with `React`, `Node.js`, `Express`, `MongoDB`.  
-Certified in Python, C, AIML, and Web Development.
+## About
 
+I'm **Jarajapu Gowtham**, a BCA Honours student and MERN Stack Developer focused on building responsive and user-friendly web applications. I have hands-on project experience with **JavaScript, React.js, Node.js, Express.js and MongoDB**, along with REST API integration and database management.
 
----
-
-### 🛠️ Tech Stack
-<p align="center">
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-</p>
+I enjoy turning ideas into functional applications, solving development challenges and continuously improving my technical skills. I'm looking forward to contributing to real-world projects through software development internships and entry-level opportunities.
 
 ---
 
-### 📌 Featured Projects
+## Technology Stack
 
 <div align="center">
 
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=js,python,java,c,cs,html,css" alt="JavaScript, Python, Java, C, C Sharp, HTML and CSS" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap,vite" alt="React, Redux, Tailwind CSS, Bootstrap and Vite" />
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Node.js, Express, MongoDB and MySQL" />
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" alt="Git, GitHub, VS Code and Vercel" />
+
+</div>
+
+Additional experience: REST APIs · JWT Authentication · React Router · OpenWeather API · Render
+
+---
+
+## Featured Projects
+
 <table>
 <tr>
-<td align="center" width="50%">
-  
-### 🌤️ Sky Cast
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+<td width="50%" valign="top">
 
-Weather app using OpenWeather API.  
-Live temp, humidity, wind data.  
-Responsive + Clean UI
+### 💊 PharmaVexa
 
-**[🔗 Live Demo](https://sky-cast-gamma-steel.vercel.app)** | **[💻 Source](https://github.com/jarajapugowtham/Sky-cast-)**
+A pharmacy-focused web application built to provide a practical digital experience for medicine-related workflows.
+
+**Technologies:** React · JavaScript · Node.js · Express · MongoDB
+
+[Live Demo](https://pharma-vexa.vercel.app/) · [Source Code](https://github.com/jarajapugowtham/PharmaVexa)
 
 </td>
-<td align="center" width="50%">
+<td width="50%" valign="top">
 
-### 📚 APSCHE Practice Portal  
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+### 🌦️ Sky Cast
 
-UI clone of APSCHE Web Options Portal.  
-Rank eligibility, college selection, timer.  
-Mobile-first responsive design
+A responsive weather dashboard that uses weather API data to display current conditions and useful weather details.
 
-**[🔗 Live Demo](https://jarajapugowtham.github.io/Apsche.practicemodel/)** | **[💻 Source](https://github.com/jarajapugowtham/Apsche.practicemodel)**
+**Technologies:** React · Tailwind CSS · OpenWeather API
+
+[Live Demo](https://sky-cast-gamma-steel.vercel.app/) · [Source Code](https://github.com/jarajapugowtham/Sky-cast-)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💳 DigiWallet
+
+A digital wallet project focused on core wallet-style application workflows and interface development.
+
+**Technologies:** JavaScript · Web Development
+
+[Source Code](https://github.com/jarajapugowtham/DigiWallet)
+
+</td>
+<td width="50%" valign="top">
+
+### More work
+
+Explore my GitHub repositories for practice projects, experiments and ongoing development.
+
+[Browse Repositories](https://github.com/jarajapugowtham?tab=repositories)
 
 </td>
 </tr>
 </table>
 
+---
+
+## Certifications
+
+| Certification | Issuer |
+|---|---|
+| JavaScript | Infosys Springboard |
+| Introduction to Artificial Intelligence | Infosys Springboard |
+| GitHub Foundations | Microsoft Learn |
+| Get Started with C# | Microsoft Learn |
+| Get Started with AI-Assisted Development | Microsoft Learn |
+| C Essentials 1 & 2 | Cisco Networking Academy |
+| Python Essentials 1 & 2 | Cisco Networking Academy |
+| MePro Level 10 – English | Pearson |
+| AI and ML Research Program – Participation | ULearn |
+
+---
+
+## Hackathons & Achievements
+
+- **Campus Innovation Challenge** — Cybersecurity, Adhoc Network Tech India & Aditya Degree College (September 2026).
+- **Adhoc Aditya Ideastorm Hackathon** — Advanced Web Technologies (February 2026).
+- **Adhoc Aditya Tech Fusion Hackathon** — Web Development (November 2024).
+- **1st Winner** — Aditya Degree College Quiz (2025).
+- **1st Place** — Aditya Degree College Quiz, National Librarians Week (2024).
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=jarajapugowtham&show_icons=true&hide_border=true&bg_color=07110D&title_color=45D69A&icon_color=45D69A&text_color=E9FFF4&rank_icon=github" alt="GitHub profile statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jarajapugowtham&layout=compact&hide_border=true&bg_color=07110D&title_color=45D69A&text_color=E9FFF4" alt="Most used programming languages"/>
+
+<img src="https://streak-stats.demolab.com?user=jarajapugowtham&hide_border=true&background=07110D&ring=45D69A&fire=45D69A&currStreakLabel=E9FFF4&sideLabels=E9FFF4&currStreakNum=E9FFF4&sideNums=E9FFF4&dates=9AA9A1" alt="GitHub contribution streak"/>
+
 </div>
 
 ---
 
-### 🏆 Certifications & Achievements
+## Let's Connect
 
-**1. MERN Full Stack Internship**  
-   `Adhoc Network` | *May 4 - Jun 24, 2026*  
-   Built 2 full-stack MERN projects. Hands-on with React, Node, Express, MongoDB.
+I'm open to **software development internships, entry-level opportunities and collaborative projects**.
 
-**2. Adhoc Aditya Tech Fusion Hackathon**  
-   `Adhoc Network` | *Nov 12-15, 2024*  
-   4-day hackathon on Web Development. Team collaboration + Problem solving.
-
-**3. Python Essentials 1 & 2**  
-   `Cisco Networking Academy` | *2025*  
-   Core Python concepts, OOP, Data Structures.
-
-**4. C Essentials 2**  
-   `Cisco Networking Academy` | *2025*  
-   Advanced C programming and algorithms.
-
-**5. AIML Certification**  
-   `2025`  
-   Fundamentals of Artificial Intelligence and Machine Learning.
-
-**6. Mepro Certification**  
-   `Mepro Global` | *2024*  
-   Professional development and soft skills.
-
----
-
-### 📫 Let's Connect
-Open for **MERN Internships** & **Freelance Projects**  
-**Email:** Jarajapugowtham0851@gmail.com | **Phone:** +91-6305243360
+- **Email:** [Jarajapugowtham0851@gmail.com](mailto:Jarajapugowtham0851@gmail.com)
+- **LinkedIn:** [Jarajapu Gowtham](https://www.linkedin.com/in/jarajapu-gowtham-b304112ab/)
+- **Portfolio:** [View my portfolio](https://portfolio-jhsy.onrender.com/)
+- **GitHub:** [@jarajapugowtham](https://github.com/jarajapugowtham)
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16A36A,50:0B3D2E,100:07110D&height=110&section=footer" width="100%" alt="Emerald footer"/>
+
 </div>
