@@ -150,12 +150,12 @@ A portfolio project exploring a digital wallet concept. The repository is curren
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=jarajapugowtham&show_icons=true&hide_border=true&bg_color=07110D&title_color=79D6A8&icon_color=79D6A8&text_color=E5F2EB&ring_color=79D6A8" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jarajapugowtham&layout=compact&hide_border=true&bg_color=07110D&title_color=79D6A8&text_color=E5F2EB" alt="Most used languages"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=jarajapugowtham&show_icons=true&hide_border=true&bg_color=07110D&title_color=79D6A8&icon_color=79D6A8&text_color=E5F2EB&ring_color=79D6A8" alt="GitHub statistics"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jarajapugowtham&layout=compact&hide_border=true&bg_color=07110D&title_color=79D6A8&text_color=E5F2EB" alt="Most used languages"/>
 
 <br/>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=jarajapugowtham&hide_border=true&background=07110D&ring=79D6A8&fire=79D6A8&currStreakLabel=79D6A8&sideLabels=E5F2EB&dates=9AAFA3" alt="GitHub contribution streak"/>
+<img width="90%" src="https://streak-stats.demolab.com/?user=jarajapugowtham&hide_border=true&background=07110D&ring=79D6A8&fire=79D6A8&currStreakLabel=79D6A8&sideLabels=E5F2EB&dates=9AAFA3" alt="GitHub contribution streak"/>
 
 </div>
 
